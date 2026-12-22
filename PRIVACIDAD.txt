@@ -1,0 +1,27 @@
+POLÍTICA DE PRIVACIDAD DE YORI AI
+Última actualización: 21 de diciembre de 2026
+
+Yori funciona en tu computadora. No tiene cuentas ni servidores propios y su autor no recibe tus
+conversaciones, archivos ni datos de uso.
+
+1. QUÉ SE QUEDA EN TU COMPUTADORA
+- Conversaciones, memoria, personajes, ajustes y archivos creados se guardan en la carpeta de Yori.
+- Los modelos corren en tu equipo: lo que escribes no se envía a una IA en internet.
+- La clave de búsqueda (Tavily, opcional) se guarda cifrada con tu cuenta de Windows.
+
+2. CUÁNDO SE CONECTA A INTERNET
+- Búsquedas e imágenes: el tema se envía a DuckDuckGo o al buscador que configures, y se abren
+  páginas de los resultados. Yori puede buscar cuando tu pregunta lo necesita.
+- Clima: la ciudad se envía a Open-Meteo. Noticias: Google Noticias.
+- Descargas: modelos desde Hugging Face y motores desde GitHub. Las descripciones de los modelos
+  pueden traducirse con Google Translate o MyMemory (nunca tus conversaciones).
+- Taller de código: los programas que ejecutes pueden conectarse según lo que hagan.
+Cada servicio tiene su propia política y puede ver tu dirección IP.
+
+3. CONEXIÓN CON EL CELULAR
+- Yori abre el puerto 5000 de tu PC, cifrado con HTTPS, para el cliente Android. Solo acepta redes
+  privadas o VPN y pide la clave que viaja en el código QR.
+- El celular habla directamente con tu PC; no hay servidores intermedios de Yori.
+
+4. CONTACTO
+Abre un reporte ("issue") en la página del proyecto, sin incluir datos personales.

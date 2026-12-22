@@ -1,0 +1,48 @@
+﻿TÉRMINOS DE USO, ACEPTACIÓN Y DESLINDE DE RESPONSABILIDAD
+Yori AI
+
+Lee con atención estos términos antes de instalar Yori AI ("Yori", "el programa"). Al marcar "Acepto el acuerdo" e instalar el programa declaras que leíste, entendiste y aceptas todo lo que sigue. Si no estás de acuerdo, elige "No acepto el acuerdo" y cancela la instalación.
+
+1. QUÉ ES YORI
+Yori es un asistente de inteligencia artificial que funciona en tu propia computadora. Usa modelos de lenguaje, de imagen y de voz que se ejecutan de forma local, y puede ofrecer un servidor para usarlo desde tu celular dentro de tu red.
+
+2. LAS RESPUESTAS DE LA IA PUEDEN SER INCORRECTAS
+Los modelos de inteligencia artificial pueden equivocarse, inventar datos, dar información desactualizada o producir contenido inadecuado, aunque Yori intente revisarlos. Lo que diga o genere Yori es solo orientativo y NO sustituye el consejo de un profesional (médico, abogado, contador, asesor financiero, ingeniero u otro). Verifica siempre la información importante antes de tomar decisiones.
+
+3. USO RESPONSABLE Y LEGAL
+Te comprometes a usar Yori solo para fines legales y a respetar los derechos de otras personas. Eres el único responsable de:
+  a) lo que le pidas a Yori y de los textos, imágenes, audios, programas y archivos que generes con él;
+  b) las acciones que le pidas realizar en tu computadora (modo agente, Taller de código, creación o modificación de archivos, ejecución de programas);
+  c) los archivos y carpetas a los que le des acceso.
+No uses Yori para engañar, acosar, suplantar la identidad de nadie, crear contenido ilegal ni dañar a otras personas o sistemas.
+
+4. MODELOS, VOCES Y CONTENIDO DE TERCEROS
+Los modelos y voces que descargas (por ejemplo, desde Hugging Face) son creados por terceros y tienen sus propias licencias; algunas no permiten el uso comercial. Es tu responsabilidad revisar y cumplir esas licencias. Yori comprueba la integridad y el análisis de seguridad publicado de lo que descarga, pero no puede garantizar el comportamiento ni la licencia de contenido de terceros.
+Voces clonadas: clona solo tu propia voz o voces que tengas permiso de usar. Está prohibido usar la voz de una persona real para hacerse pasar por ella o para engañar.
+
+5. PRIVACIDAD
+Tus conversaciones, memoria y archivos se guardan en tu computadora. Yori no envía tus conversaciones al autor del programa. Algunas funciones se conectan a servicios externos solo cuando las usas: búsquedas en internet, clima, descargas de modelos y voces, o servicios cuya clave configures tú. Esos servicios tienen sus propias políticas de privacidad.
+Servidor para el celular: funciona en tu red local. No compartas el código QR ni las claves de acceso; quien los tenga podría usar tu Yori.
+
+6. SIN GARANTÍA
+Yori se entrega "TAL CUAL" y "SEGÚN DISPONIBILIDAD", sin garantías de ningún tipo, expresas ni implícitas, incluidas, entre otras, las de funcionamiento ininterrumpido o libre de errores, exactitud de los resultados, comerciabilidad o idoneidad para un propósito determinado.
+
+7. LIMITACIÓN DE RESPONSABILIDAD
+En la máxima medida que permita la ley aplicable, el autor de Yori no será responsable de ningún daño directo, indirecto, incidental, especial o consecuente derivado del uso o de la imposibilidad de usar el programa, incluidos, entre otros: pérdida o corrupción de datos, fallas o desgaste del equipo (los modelos de IA usan intensivamente el procesador, la tarjeta de video, la memoria y el disco), decisiones tomadas con base en las respuestas de la IA, costos de servicios externos o daños causados por contenido de terceros.
+
+8. REQUISITOS Y RENDIMIENTO
+Yori se adapta a tu equipo, pero la velocidad y la calidad dependen de tu hardware y de los modelos que elijas. Los modelos ocupan mucho espacio en disco; tú eliges la carpeta donde se guardan.
+
+9. DESINSTALACIÓN
+Puedes desinstalar Yori en cualquier momento desde "Aplicaciones" de Windows. Por seguridad, la desinstalación NO borra tu carpeta de modelos ni tus datos personales (memoria, chats, ajustes); puedes borrarlos tú manualmente si lo deseas.
+
+10. EDAD Y CAPACIDAD
+Al aceptar declaras que eres mayor de edad o que cuentas con el permiso de tu padre, madre o tutor para usar este programa.
+
+11. CAMBIOS
+Las versiones futuras de Yori pueden incluir términos actualizados, que se mostrarán al instalarlas.
+
+12. LICENCIA DE USO
+Yori es gratuita, pero no es software de código abierto. Su autor, Proyecto Sukunai, conserva todos los derechos. Puedes usarla gratis y copiarla para otras personas sin cobrar, sin modificarla y con todos sus archivos. No puedes venderla, publicarla como tuya ni distribuir versiones modificadas sin permiso. Esto no limita los derechos que te dan las licencias de los componentes de terceros (ver TERCEROS.txt) ni los que la ley te reconozca. Lo que crees con Yori es tuyo, según la licencia del modelo que uses.
+
+Si aceptas estos términos, elige "Acepto el acuerdo" para continuar.
