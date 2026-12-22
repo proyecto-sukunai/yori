@@ -6,6 +6,12 @@ Yori AI es una inteligencia artificial que funciona en tu propia PC. Conversa, t
 
 ### [⬇️ Descargar Yori AI para Windows y Android](https://github.com/proyecto-sukunai/yori/releases/latest)
 
+![Yori AI respondiendo en el chat](yori_chat.jpg)
+
+![Imagen original creada con Yori AI en la propia PC](yori_imagen.jpg)
+
+*Imagen original creada con Yori en la propia PC, con el modelo DreamShaper 8 LCM.*
+
 ## Qué puede hacer
 
 - **Chat con IA en tu PC:** usa modelos GGUF con llama.cpp, y tus conversaciones se guardan en tu computadora.
@@ -38,6 +44,17 @@ Yori AI es una inteligencia artificial que funciona en tu propia PC. Conversa, t
 4. Para el celular: **Ajustes → Emparejar App Android**. Ambos deben estar en la misma red o en una VPN como Tailscale.
 
 No abras el puerto 5000 en tu módem ni compartas el código QR: quien lo tenga puede usar tu Yori.
+
+## Dónde se desarrolló
+
+Yori se desarrolla y se prueba en esta PC:
+
+| Componente | Modelo |
+|---|---|
+| Procesador | Intel Xeon W-2155 (10 núcleos) |
+| Memoria | 16 GB de RAM DDR4 |
+| Tarjetas gráficas | NVIDIA Quadro P2000 (5 GB) y Quadro P1000 (4 GB) |
+| Sistema | Windows 10 Pro for Workstations |
 
 ## Preguntas frecuentes
 
