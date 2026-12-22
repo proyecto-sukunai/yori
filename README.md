@@ -47,7 +47,7 @@ No abras el puerto 5000 en tu módem ni compartas el código QR: quien lo tenga 
 
 ## Dónde se desarrolló
 
-Yori se desarrolla y se prueba en esta PC:
+Yori se desarrolla y se prueba en esta PC. Es solo un dato informativo: **no son las especificaciones recomendadas ni las mínimas**. Lo que necesitas está en «Requisitos».
 
 | Componente | Modelo |
 |---|---|
